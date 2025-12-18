@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Revision">
+    
+    <title>Academic Revision Portal</title>
+    <style>
+        :root { --primary: #1a2a6c; --secondary: #b21f1f; --text: #333; --bg: #ffffff; }
+        
+        body { 
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6; 
+            color: var(--text); 
+            background: #f0f2f5; 
+            margin: 0;
+            padding: env(safe-area-inset-top) 20px 40px 20px; /* Respects iPhone Notch */
+            -webkit-text-size-adjust: 100%;
+        }
+
+        .container { 
+            max-width: 100%; 
+            margin: 20px auto; 
+            background: var(--bg); 
+            padding: 30px 20px; 
+            border-radius: 15px; /* Softer app-like corners */
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08); 
+        }
+
+        header { 
+            text-align: center; 
+            border-bottom: 2px solid var(--primary); 
+            margin-bottom: 30px; 
+            padding-bottom: 20px;
+        }
+
+        h1 { color: var(--primary); font-size: 1.8rem; margin: 0 0 10px 0; }
+        p { margin: 0; color: #666; font-size: 0.95rem; }
+        
+        h2 { 
+            color: var(--primary); 
+            border-bottom: 1px solid #eee; 
+            padding-bottom: 10px; 
+            margin-top: 30px; 
+            font-size: 1.4rem; 
+        }
+        
+        .methodology { 
+            background: #fff; 
+            padding: 20px; 
+            border-left: 5px solid var(--secondary); 
+            border-radius: 8px;
+            margin-bottom: 30px; 
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+
+        .card {
+            background: #fff;
+            padding: 20px;
+            border-radius: 12px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+        }
+
+        ul { padding-left: 20px; }
+        li { margin-bottom: 12px; }
+        
+        /* Big Touchable Buttons for Mobile */
+        a.resource-btn { 
+            display: block;
+            background-color: #f8f9fa;
+            color: var(--primary);
+            text-decoration: none; 
+            font-weight: 600; 
+            padding: 12px;
+            margin-top: 10px;
+            border-radius: 8px;
+            border: 1px solid #ddd;
+            text-align: center;
+        }
+        
+        a.resource-btn:active {
+            background-color: #e2e6ea;
+            transform: scale(0.98);
+        }
+        
+        .footer { 
+            margin-top: 40px; 
+            text-align: center; 
+            font-size: 0.85rem; 
+            color: #999; 
+            font-style: italic; 
+            padding-bottom: env(safe-area-inset-bottom);
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>GCSE Prep</h1>
+        <p>Independent Study Portal</p>
+    </header>
+
+    <div class="methodology">
+        <h2>The 3-Step Strategy</h2>
+        <p>Stuck? Don't guess. Follow the method:</p>
+        <ol>
+            <li><strong>Deconstruct:</strong> Find the command word (e.g., "Analyse", "Calculate").</li>
+            <li><strong>Review:</strong> Check your notes or the guides below.</li>
+            <li><strong>Draft:</strong> Attempt it, then check the mark scheme.</li>
+        </ol>
+    </div>
+
+    <div class="card">
+        <h2>Mathematics</h2>
+        <ul>
+            <li><strong>Formulae First:</strong> Write down relevant formulae before solving.</li>
+            <li><strong>Show Working:</strong> Marks are given for method, not just answers.</li>
+        </ul>
+        <a href="https://www.mathsgenie.co.uk" target="_blank" class="resource-btn">Maths Genie (By Grade)</a>
+        <a href="https://corbettmaths.com/5-a-day/gcse/" target="_blank" class="resource-btn">CorbettMaths 5-a-Day</a>
+    </div>
+
+    <div class="card">
+        <h2>English</h2>
+        <ul>
+            <li><strong>Language:</strong> How does the writer use techniques to persuade?</li>
+            <li><strong>Literature:</strong> Use PEE (Point, Evidence, Explanation).</li>
+        </ul>
+        <a href="https://www.bbc.co.uk/bitesize/subjects/zr9pvcw" target="_blank" class="resource-btn">BBC Bitesize English</a>
+        <a href="https://www.physicsandmathstutor.com/english-revision/" target="_blank" class="resource-btn">PMT Notes & Themes</a>
+    </div>
+
+    <div class="footer">
+        "Knowledge is the result of effort."
+    </div>
+</div>
+
+</body>
+</html>
